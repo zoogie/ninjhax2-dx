@@ -14,7 +14,7 @@
 	("MENU_LAUNCHER_SIZE", "0x10110"),
 	("LAUNCHER_DL_URL", "\"http://tekito.cloudfree.jp/hax/launcher/old-j.dat\""),
 	("BOOT3DSX_DL_URL", "\"http://tekito.cloudfree.jp/hax/boot.3dsx\""),
-	("BOOT3DSX_SIZE", "0x96A0"),
+	("BOOT3DSX_SIZE", "0x9630"),
 	("MENU_LOADEDROP_BKP_BUFADR", "(MENU_LOADEDROP_BUFADR + 0x8000)"),
 	("MENU_PARAMETER_SIZE", "(0x800)"),
 	("MENU_PARAMETER_BUFADR", "(MENU_LOADEDROP_BUFADR - MENU_PARAMETER_SIZE*6)"),
