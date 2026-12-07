@@ -1,4 +1,4 @@
-# badlicensehax
+# b1hax
 
 A PC-free, SD-manipulation-free Nintendo 3DS CFW (`boot9strap` + `Luma3DS`) installation method via *Yo-kai Watch Busters*.
 
@@ -6,7 +6,7 @@ A PC-free, SD-manipulation-free Nintendo 3DS CFW (`boot9strap` + `Luma3DS`) inst
 
 ## Overview
 
-`badlicensehax` exploits the QR scanner in the B1F Tekkigun license registration menu using a modified `ninjhax` payload. Leveraging the game's network permissions, it fetches all required files remotely to the SD card and chains directly into the Homebrew Launcher, `nimdsphax`, and `SafeB9SInstaller`—no PC or manual SD card setup required.
+`b1hax` exploits the QR scanner in the B1F Tekkigun license registration menu using a modified `ninjhax` payload. Leveraging the game's network permissions, it fetches all required files remotely to the SD card and chains directly into the Homebrew Launcher, `nimdsphax`, and `SafeB9SInstaller`—no PC or manual SD card setup required.
 
 ## Requirements
 
