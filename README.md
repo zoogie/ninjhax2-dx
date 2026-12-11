@@ -37,7 +37,7 @@ GM9 Scripts, FBI.cia, and ftpd-classic.cia have been downloaded.
 Use at your own risk. The author is not responsible for any bricked consoles, data loss, or bans. Because this exploit relies on specific memory layout, deviating from the game requirements (e.g., party composition or skipping the reboot) may cause it to fail.
 
 ## Credits
-
+- **[yw-QR-pwn](https://github.com/0xiuks/yw-QR-pwn)** — 0xiuks
 - **ninjhax** — smea & contributors
 - **nimdsphax** — zoogie & contributors
 - **boot9strap / SafeB9SInstaller** — SciresM, d0k3 & contributors
