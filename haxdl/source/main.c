@@ -36,15 +36,12 @@ static const item_s s_items[] =
 	{ "/3ds/nimdsphax/nimdsphax.smdh",   "1765af342f29cc1bfc3a8350c3fdbbe0b2f3b891b7808e27d0cc4ad3908dc66b" },
 	{ "/3ds/nimdsphax/nimdsphax.xml",    "32256f5ced984a74eace0f348fa429ba2f70faff2f20a3fa5a9b49da22a9d086" },
 	{ "/SafeB9SInstaller.bin",           "5c31f0feee8d5a7ae840b28456498797ada7384e5bc74750deb149f6fb9fd154" },
-	{ "/cias/FBI.cia",                   "09b535826caa9b04a682ec07e0df605b5d8774af35b4dd77955e6c913df1a48b" },
-	{ "/cias/ftpd-classic.cia",          "4094e0d86d7fb457c187dfd47847e280cbc26f131dff9292b69648a367735321" },
 	{ "/boot.firm",                    "0d563fcb82f066474ba7839b2be314829dde20d473290065210c255f7dda7ed9" },
 	{ "/boot9strap/boot9strap.firm",     "72002296d1b8b1d4e462ea340124d836ba7f8d6bf16617f369ed90983c42bb98" },
 	{ "/boot9strap/boot9strap.firm.sha", "a8e163486b124685709492059344d347544745c95ece3b66a8cea373722def52" },
-	{ "/gm9/scripts/GM9Megascript.gm9",  "d2597ef60153cd2e53ee8c9a0bbe264de6d4966cf3cd4f2d6aff5f0e53a54860" },
-	{ "/gm9/scripts/NANDManager.gm9",    "16fdc962821f1eae88042a0e7dd1ffe149e05084839ac0f4003aaa8a90f0bdc3" },
-	{ "/luma/payloads/GodMode9.firm",    "596a3d5af92d60e6c39612a33a90c095c37e822f4a4351b4b4100e026249c9cc" },
 	{ "/config/ssl/cacert.pem",         "796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe" },
+	{ "/luma/payloads/x_finalize_helper.firm", "1665e5e34a9a4214eded601647709509d2fca408db27902512a9163e087505a3" },
+	{ "/finalize.romfs",                 "d1b76e58eba5b12d7c609e1f05edd5b245d5d74c86580d69d0f5ebc02529e404" },
 	// Last: overwrites sdmc:/boot.3dsx (hbmenu). This app does not use romfs, so the
 	// file is not held open even if this app was itself launched as boot.3dsx.
 	{ "/boot.3dsx",                      "ee0759707f87bf16d17c5dbe3332d1c5f57bc80b27ef7eaf375b20fb7ec7aefb" },
